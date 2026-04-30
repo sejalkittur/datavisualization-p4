@@ -1,6 +1,6 @@
 import streamlit as st
 import numpy as np
-model  =pickle.load(open('iris_model.pkl','rb'))
+model  = pickle.load(open('iris_model.pkl','rb'))
 st.title('Iris prediction and visualization')
 
 sepal_length = st.slider("sepal Length",4.0,8.0,5.0)
